@@ -1,0 +1,42 @@
+{
+  "name": "Comment",
+  "type": "object",
+  "properties": {
+    "post_id": {
+      "type": "string",
+      "description": "Post this comment belongs to"
+    },
+    "parent_comment_id": {
+      "type": "string",
+      "description": "Parent comment ID for threading (null for top-level)"
+    },
+    "content": {
+      "type": "string",
+      "description": "Comment text"
+    },
+    "anonymous_name": {
+      "type": "string",
+      "description": "Anonymous name for this thread"
+    },
+    "upvotes": {
+      "type": "number",
+      "default": 0
+    },
+    "downvotes": {
+      "type": "number",
+      "default": 0
+    },
+    "is_flagged": {
+      "type": "boolean",
+      "default": false
+    },
+    "is_removed": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "post_id",
+    "content"
+  ]
+}
